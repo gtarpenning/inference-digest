@@ -1208,6 +1208,7 @@
 "hn:50774037": "2026-12-06",
 "hn:50938821": "2026-12-18",
 "hn:50956530": "2026-12-19",
+"hn:50972876": "2026-12-20",
 "https://anthropic.com/research/a-postmortem-of-three-recent-issues": "2026-11-22",
 "https://anthropic.com/research/advanced-tool-use": "2026-11-22",
 "https://anthropic.com/research/april-23-postmortem": "2026-11-22",
@@ -1472,6 +1473,7 @@
 "https://modal.com/blog/vm-sandbox-filesystem": "2026-11-22",
 "https://modal.com/blog/what-happens-to-political-censorship-inside-an-agent-harness": "2026-12-16",
 "https://modal.com/blog/windows-sandboxes-available-beta": "2026-12-15",
+"https://newsletter.semianalysis.com/p/chinas-west-texas-inside-inner-mongolias": "2026-12-20",
 "https://newsletter.semianalysis.com/p/cybersecurity-monday-the-covid-moment": "2026-11-30",
 "https://newsletter.semianalysis.com/p/evaluating-recent-model-releases": "2026-11-26",
 "https://newsletter.semianalysis.com/p/ingot-we-trust-musks-moves-towards": "2026-12-18",
@@ -1643,6 +1645,7 @@
 "https://vllm.ai/blog/2026-12-16-kimi-k31-pro-di-mi355x": "2026-12-16",
 "https://vllm.ai/blog/2026-12-16-vllm-gr-onetrans-production-serving": "2026-12-17",
 "https://vllm.ai/blog/2026-12-18-toward-zero-mismatch-rl-any-mix-nvidia-gpus": "2026-12-19",
-"https://vllm.ai/blog/2026-12-18-vllm-ascend-eplb": "2026-12-18"
+"https://vllm.ai/blog/2026-12-18-vllm-ascend-eplb": "2026-12-18",
+"https://vllm.ai/blog/2026-12-18-zero-mismatch-gb200-h200-deepseek-v41": "2026-12-20"
 }
 }
