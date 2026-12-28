@@ -1490,6 +1490,7 @@
 "hn:51022963": "2026-12-24",
 "hn:51025904": "2026-12-24",
 "hn:51050669": "2026-12-26",
+"hn:51079145": "2026-12-28",
 "https://anthropic.com/research/a-postmortem-of-three-recent-issues": "2026-11-22",
 "https://anthropic.com/research/advanced-tool-use": "2026-11-22",
 "https://anthropic.com/research/april-23-postmortem": "2026-11-22",
@@ -1952,6 +1953,7 @@
 "https://vllm.ai/blog/2026-12-21-muse-glimmer-1-5": "2026-12-22",
 "https://vllm.ai/blog/2026-12-21-vllm-sr-recipes": "2026-12-21",
 "https://vllm.ai/blog/2026-12-22-ergo-activation-sparsity": "2026-12-23",
-"https://vllm.ai/blog/2026-12-23-glm54-day0": "2026-12-24"
+"https://vllm.ai/blog/2026-12-23-glm54-day0": "2026-12-24",
+"https://vllm.ai/blog/2026-12-28-vllm-ascend-hardware-plugin": "2026-12-28"
 }
 }
